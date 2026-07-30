@@ -8,8 +8,8 @@ st.set_page_config(page_title="Autoencoder vs U-Net Denoising", layout="wide")
 
 IMG_SIZE = 256
 
-AE_MODEL_PATH = "models/best_AutoEncoder.keras"
-UNET_MODEL_PATH = "models/best_UNet.keras"
+AE_MODEL_PATH = "best_AutoEncoder.keras"
+UNET_MODEL_PATH = "best_UNet.keras"
 
 
 def psnr_metric(y_true, y_pred):
